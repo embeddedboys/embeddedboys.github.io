@@ -1,8 +1,8 @@
 {
-  "label": "产品分类",
-  "position": 1,
-  "link": {
-    "type": "generated-index",
-    "description": " "
-  }
+	"label": "产品分类",
+	"position": 1,
+	"link": {
+		"type": "generated-index",
+		"description": " "
+	}
 }

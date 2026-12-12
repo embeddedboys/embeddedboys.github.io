@@ -1,4 +1,8 @@
 {
 	"label": "Pico 显示拓展板",
-	"position": 1
+	"position": 1,
+	"link": {
+		"type": "generated-index",
+		"description": "Pico DM 系列显示拓展板产品文档"
+	}
 }

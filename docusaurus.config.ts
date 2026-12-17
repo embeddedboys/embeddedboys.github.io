@@ -4,7 +4,7 @@ import type * as Preset from "@docusaurus/preset-classic";
 
 const config: Config = {
 	title: "embeddedboys",
-	tagline: "If you game is creation, you go where the action is.",
+	tagline: "If your game is creation, you go where the action is.",
 	favicon: "img/embeddedboys-icon.png",
 
 	// Set the production url of your site here
@@ -38,7 +38,7 @@ const config: Config = {
 					sidebarPath: "./sidebars.ts",
 					// Please change this to your repo.
 					// Remove this to remove the "edit this page" links.
-					editUrl: "https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/",
+					editUrl: "https://github.com/embeddedboys/embeddedboys.github.io/edit/master/",
 				},
 				// blog: {
 				//   showReadingTime: false,
@@ -64,7 +64,7 @@ const config: Config = {
 
 	themeConfig: {
 		// Replace with your project's social card
-		image: "img/docusaurus-social-card.jpg",
+		image: "img/social-card.png",
 		navbar: {
 			title: "embeddedboys",
 			logo: {
@@ -77,6 +77,11 @@ const config: Config = {
 					to: "/products",
 					position: "left",
 					label: "产品中心",
+				},
+				{
+					href: "https://embeddedboys.com/uploads/",
+					position: "left",
+					label: "下载中心",
 				},
 				// {to: '/blog/embeddedboys', label: '关于我们', position: 'left'},
 				{
@@ -102,6 +107,23 @@ const config: Config = {
 				//     },
 				//   ],
 				// },
+				{
+					title: "资源",
+					items: [
+						{
+							label: "产品中心",
+							to: "/products",
+						},
+						{
+							label: "下载中心",
+							href: "https://embeddedboys.com/uploads/",
+						},
+						{
+							label: "文档站",
+							href: "https://docs.embeddedboys.com/",
+						},
+					],
+				},
 				{
 					title: "社区",
 					items: [

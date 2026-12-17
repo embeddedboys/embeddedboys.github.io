@@ -17,7 +17,10 @@ function HomepageHeader() {
 			)}
 		>
 			<div className="container">
-				<Heading as="h1" className="hero__title">
+				<Heading
+					as="h1"
+					className={clsx("hero__title", styles.heroTitle)}
+				>
 					{siteConfig.title}
 				</Heading>
 				<p className="hero__subtitle">
@@ -30,6 +33,12 @@ function HomepageHeader() {
 					>
 						产品中心
 					</Link>
+					<a
+						className="button button--outline button--secondary button--lg"
+						href="https://embeddedboys.com/uploads/"
+					>
+						下载中心
+					</a>
 				</div>
 			</div>
 		</header>
@@ -40,8 +49,8 @@ export default function Home(): JSX.Element {
 	const { siteConfig } = useDocusaurusContext();
 	return (
 		<Layout
-			title={`${siteConfig.title}`}
-			description="Description will go into a meta tag in <head />"
+			title="开源软硬件与产品文档"
+			description="EmbeddedBoys 开源软硬件：Pico DM 显示拓展板、Raspberry Pi 显示 HAT、USB 显示器与嵌入式 Linux 开发板。"
 		>
 			<HomepageHeader />
 			<main>

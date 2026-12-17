@@ -16,8 +16,15 @@
 	}
 }
 
+.heroTitle {
+	font-size: clamp(2.2rem, 8vw, 3.75rem);
+	white-space: nowrap;
+}
+
 .buttons {
 	display: flex;
 	align-items: center;
 	justify-content: center;
+	gap: 0.75rem;
+	flex-wrap: wrap;
 }

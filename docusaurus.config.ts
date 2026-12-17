@@ -74,8 +74,7 @@ const config: Config = {
 			items: [
 				{ to: "/", label: "首页", position: "left" },
 				{
-					type: "docSidebar",
-					sidebarId: "tutorialSidebar",
+					to: "/products",
 					position: "left",
 					label: "产品中心",
 				},
